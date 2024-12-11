@@ -1,3 +1,4 @@
 # Sbshell
 # 🖥️界面预览
-![image](https://github.com/user-attachments/assets/2eed767f-6db7-4a3a-8502-f9c319447574)
+![image](https://github.com/user-attachments/assets/8ec67688-cb8a-4789-b66a-f28ca31066d5)
+
