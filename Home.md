@@ -1,6 +1,7 @@
 # Sbshell
 # 🖥️界面预览
-![image](https://github.com/user-attachments/assets/8ec67688-cb8a-4789-b66a-f28ca31066d5)
+![image](https://github.com/user-attachments/assets/77932610-42d7-44cb-9b94-9e0938fa275b)
+
 ## 注意事项：
 
 - 使用脚本需要root登录ssh，如普通用户登录再切换可能会有问题。
