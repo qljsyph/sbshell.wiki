@@ -12,6 +12,7 @@
   入站中的tproxy监听端口必须为：`"listen_port": 7895,`，route模块必须添加mark标记：`"default_mark": 666,`
 - 如果使用的pve-lxc容器，请开启特权模式，否则tun模式内核无法创建防火墙规则，建议使用正常的虚拟机。
 - 面板自动更新优先配置文件定义，如果未定义则使用默认值Zephyruso面板
+- 更新singbox后，请reboot下系统
 
 - 官方openwrt商店的singbox版本比较低，使用提供的配置请自行替换内核为1.11，或用自己的低版本配置文件。
 
