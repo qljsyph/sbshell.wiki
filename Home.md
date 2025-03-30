@@ -17,11 +17,13 @@
 - 官方openwrt商店的singbox版本比较低，使用提供的配置请自行替换内核为1.11，或用自己的低版本配置文件。
 
 debian卸载：
-sudo apt-get remove --purge -y sing-box sing-box-beta
+sudo apt-get remove --purge -y sing-box sing-box-beta  
 sudo rm -rf /etc/sing-box
 
 openwrt卸载：
-opkg remove --purge sing-box
+opkg remove --purge sing-box  
+rm -rf /etc/sing-box
+
 
 
 
